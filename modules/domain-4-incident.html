@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Domain 4: Incident Management — CISM Exam Prep</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body data-module-slug="domain-4">
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="brand">CISM Exam Prep <span class="badge">Study Guide</span></a>
+      <nav class="nav">
+        <a href="../index.html">Home</a>
+        <a href="domain-1-governance.html">D1 Governance</a>
+        <a href="domain-2-risk.html">D2 Risk</a>
+        <a href="domain-3-program.html">D3 Program</a>
+        <a href="domain-4-incident.html" class="active">D4 Incident</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div style="color: var(--accent); font-weight: 600; letter-spacing: 1px; font-size: .8rem; text-transform: uppercase;">Domain 4 · ~30% of exam</div>
+      <h1 style="margin-top: 6px;">Incident Management</h1>
+      <p style="color: var(--muted);">Plan, establish, and manage the capability to respond to and recover from disruptive and disastrous events that affect the organization, in alignment with risk management and business continuity objectives.</p>
+    </section>
+
+    <div class="toc">
+      <h4>In this module</h4>
+      <ol>
+        <li><a href="#sub-4a1">4A.1 Incident Response Plan</a></li>
+        <li><a href="#sub-4a2">4A.2 Business Impact Analysis (BIA)</a></li>
+        <li><a href="#sub-4a3">4A.3 Business Continuity Plan (BCP)</a></li>
+        <li><a href="#sub-4a4">4A.4 Disaster Recovery Plan (DRP)</a></li>
+        <li><a href="#sub-4a5">4A.5 Incident Classification / Categorization</a></li>
+        <li><a href="#sub-4a6">4A.6 Incident Management Training, Testing, and Evaluation</a></li>
+        <li><a href="#sub-4b1">4B.1 Incident Management Tools and Techniques</a></li>
+        <li><a href="#sub-4b2">4B.2 Incident Investigation and Evaluation</a></li>
+        <li><a href="#sub-4b3">4B.3 Incident Containment Methods</a></li>
+        <li><a href="#sub-4b4">4B.4 Incident Response Communications</a></li>
+        <li><a href="#sub-4b5">4B.5 Incident Eradication and Recovery</a></li>
+        <li><a href="#sub-4b6">4B.6 Post-incident Review Practices</a></li>
+      </ol>
+    </div>
+
+    <section class="submodule" id="sub-4a1">
+      <h3>4A.1 Incident Response Plan <span class="tag">Part A · Readiness</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Phases (NIST SP 800-61): Preparation → Detection &amp; Analysis → Containment, Eradication &amp; Recovery → Post-Incident Activity.</li>
+          <li>Plan defines: roles and responsibilities, severity levels, escalation triggers, communication paths, decision authority (who can disconnect, isolate, declare).</li>
+          <li>The incident commander is a role, not a title — the person empowered to make decisions during the incident.</li>
+          <li>Plan must be approved by senior management and tested regularly.</li>
+        </ul>
+      </div>
+      <div id="qs-4a1"></div>
+    </section>
+
+    <section class="submodule" id="sub-4a2">
+      <h3>4A.2 Business Impact Analysis (BIA) <span class="tag">Part A · Readiness</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>BIA identifies critical processes, supporting assets, dependencies, and quantifies the impact of disruption over time.</li>
+          <li>Outputs include: <strong>RTO</strong> (recovery time objective — how fast must it be back), <strong>RPO</strong> (recovery point objective — how much data loss is acceptable), <strong>MTD</strong> (maximum tolerable downtime), and dependency maps.</li>
+          <li>BIA is performed by the business with security/BC facilitation. The business knows the impact; security/BC quantifies and aggregates.</li>
+          <li>BIA drives BCP/DRP design — strategy follows from BIA, not the other way around.</li>
+        </ul>
+      </div>
+      <div id="qs-4a2"></div>
+    </section>
+
+    <section class="submodule" id="sub-4a3">
+      <h3>4A.3 Business Continuity Plan (BCP) <span class="tag">Part A · Readiness</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>BCP focuses on continuing critical business functions during disruption — people, processes, locations, suppliers, communications.</li>
+          <li>Strategies: alternative sites, manual workarounds, alternative suppliers, remote work, mutual aid agreements.</li>
+          <li>BCP must be tested (tabletop, walkthrough, simulation, full interruption) and updated after material change.</li>
+          <li>BCP and DRP are related but distinct: BCP keeps the business running; DRP recovers technology.</li>
+        </ul>
+      </div>
+      <div id="qs-4a3"></div>
+    </section>
+
+    <section class="submodule" id="sub-4a4">
+      <h3>4A.4 Disaster Recovery Plan (DRP) <span class="tag">Part A · Readiness</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>DRP recovers IT and information assets to support business continuity.</li>
+          <li>Recovery site options: hot (always-on, fast, expensive), warm (configured, partial data, moderate), cold (space + power only, slow, cheap), cloud-based, mobile.</li>
+          <li>RTO/RPO drive recovery architecture and budget. Tighter targets cost more.</li>
+          <li>Backups must be tested by restoration — untested backups fail under pressure.</li>
+        </ul>
+      </div>
+      <div id="qs-4a4"></div>
+    </section>
+
+    <section class="submodule" id="sub-4a5">
+      <h3>4A.5 Incident Classification / Categorization <span class="tag">Part A · Readiness</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Severity levels are defined in advance with explicit triggers — so analysts don't negotiate severity in the moment.</li>
+          <li>Categorization (e.g., malware, unauthorized access, data exposure, DoS, insider) drives response playbooks.</li>
+          <li>Severity should consider impact, scope, sensitivity, and reversibility — not just technical type.</li>
+          <li>Mis-categorization is a common cause of late escalation; build classification training into the program.</li>
+        </ul>
+      </div>
+      <div id="qs-4a5"></div>
+    </section>
+
+    <section class="submodule" id="sub-4a6">
+      <h3>4A.6 Training, Testing, and Evaluation <span class="tag">Part A · Readiness</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Tabletop exercises validate decision-making and process. Simulations and live drills validate execution.</li>
+          <li>Test the plan with the people who will actually run it during a real incident — not with substitutes.</li>
+          <li>Lessons learned must close the loop into the plan, runbooks, and tooling — exercises that don't change anything are theater.</li>
+          <li>Frequency depends on risk; high-impact scenarios are tested more often than low.</li>
+        </ul>
+      </div>
+      <div id="qs-4a6"></div>
+    </section>
+
+    <section class="submodule" id="sub-4b1">
+      <h3>4B.1 Incident Management Tools and Techniques <span class="tag">Part B · Operations</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Core capability stack: SIEM, EDR/XDR, SOAR, threat intel, ticketing/case management, forensics tooling, and out-of-band communications.</li>
+          <li>Out-of-band comms (separate phones, separate chat) are critical when the primary environment is compromised.</li>
+          <li>Playbooks and runbooks turn tribal knowledge into repeatable action; they are living artifacts.</li>
+          <li>Tooling must integrate. A best-of-breed stack with no integration creates handoff failures during incidents.</li>
+        </ul>
+      </div>
+      <div id="qs-4b1"></div>
+    </section>
+
+    <section class="submodule" id="sub-4b2">
+      <h3>4B.2 Incident Investigation and Evaluation <span class="tag">Part B · Operations</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Preserve evidence with chain of custody: time, handler, method, hash. Investigations may become legal proceedings.</li>
+          <li>Order of volatility: capture volatile data (memory, network state) before non-volatile (disk, archives).</li>
+          <li>Distinguish indicators of compromise (IoCs), tactics/techniques/procedures (TTPs), and root cause. Each informs different decisions.</li>
+          <li>Evaluate scope ruthlessly: lateral movement, persistence, exfiltration. Underscoping is the most common investigation failure.</li>
+        </ul>
+      </div>
+      <div id="qs-4b2"></div>
+    </section>
+
+    <section class="submodule" id="sub-4b3">
+      <h3>4B.3 Incident Containment Methods <span class="tag">Part B · Operations</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Containment options: short-term (isolate, block, disable account) vs. long-term (segment, rebuild, change credentials).</li>
+          <li>Choose containment based on damage potential, evidence preservation needs, service criticality, and resource availability.</li>
+          <li>Decide: continue to observe (deception/intel value) vs. immediate containment. The wrong call has business consequences.</li>
+          <li>Containment authority must be predetermined: who can pull a server from the network at 2am?</li>
+        </ul>
+      </div>
+      <div id="qs-4b3"></div>
+    </section>
+
+    <section class="submodule" id="sub-4b4">
+      <h3>4B.4 Incident Response Communications <span class="tag">Part B · Operations</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Internal: incident team, IT, legal, HR, executives, board. External: customers, regulators, law enforcement, partners, media.</li>
+          <li>Pre-approved templates and decision trees prevent ad-hoc messaging that creates legal or reputational exposure.</li>
+          <li>Single authoritative spokesperson externally; rumor control internally.</li>
+          <li>Notification timelines vary by obligation — GDPR (72h to regulator), SEC (4 business days for material events), state laws, contracts. Track them.</li>
+        </ul>
+      </div>
+      <div id="qs-4b4"></div>
+    </section>
+
+    <section class="submodule" id="sub-4b5">
+      <h3>4B.5 Incident Eradication and Recovery <span class="tag">Part B · Operations</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Eradication removes the cause: malware, attacker access, persistence mechanisms, compromised credentials.</li>
+          <li>Recovery restores normal operations: validated rebuild, reset credentials, restore data, verify integrity, monitor closely.</li>
+          <li>Don't declare recovery before eradication is verified. Re-emergence is common when shortcuts are taken.</li>
+          <li>Heightened monitoring after recovery catches re-entry attempts and reassures the business.</li>
+        </ul>
+      </div>
+      <div id="qs-4b5"></div>
+    </section>
+
+    <section class="submodule" id="sub-4b6">
+      <h3>4B.6 Post-Incident Review <span class="tag">Part B · Operations</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Conduct a blameless post-incident review focused on systemic causes — not on individuals.</li>
+          <li>Outputs: timeline, root cause(s), what worked, what didn't, action items with owners and dates, control improvements, plan updates.</li>
+          <li>Track action items to closure. Lessons unimplemented are lessons unlearned.</li>
+          <li>Aggregate trends across incidents inform program priorities and risk register updates.</li>
+        </ul>
+      </div>
+      <div id="qs-4b6"></div>
+    </section>
+
+    <div class="score-bar" id="score-bar">
+      <span class="progress">0 of 0 answered</span>
+      <span class="score">0 / 0 correct</span>
+      <button id="reset-module" type="button">Reset module</button>
+    </div>
+
+    <div class="module-nav">
+      <a href="domain-3-program.html">← Domain 3: Program</a>
+      <a href="../index.html">Home</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">CISM Exam Prep · Domain 4 of 4</div>
+  </footer>
+
+  <script src="../assets/js/quiz.js"></script>
+  <script>
+    const QUESTIONS = [
+      // 4A.1 IR Plan
+      {
+        id: 'd4-4a1-1', sub: '4a1',
+        scenario: "During an incident, your SOC analyst is unsure whether they are authorized to disconnect a production server from the network. They escalate twice and lose 40 minutes.",
+        question: "What is the PRIMARY issue with the IR plan?",
+        options: [
+          "The analyst lacks technical training.",
+          "Decision authority and pre-approved containment actions for defined scenarios were not documented in the plan, so analysts negotiate authority during incidents.",
+          "The escalation chain is too long.",
+          "The SOC needs more headcount."
+        ],
+        answer: 1,
+        explanation: "Mature IR plans pre-authorize containment actions for defined severity levels and scenarios — the analyst should not be negotiating authority at 2am. Decision rights, containment criteria, and notification triggers must be documented and approved in advance."
+      },
+      {
+        id: 'd4-4a1-2', sub: '4a1',
+        scenario: "Your IR plan was last updated 18 months ago. The organization has migrated significant workloads to the cloud and onboarded a new MDR provider since then.",
+        question: "What is the MOST appropriate immediate action?",
+        options: [
+          "Continue using the existing plan.",
+          "Update the plan to reflect new environments, contacts, tooling, and roles, and re-test the relevant scenarios.",
+          "Wait for the next annual cycle.",
+          "Replace the plan with vendor-provided templates."
+        ],
+        answer: 1,
+        explanation: "Plans must reflect current reality. Cloud and a new MDR change roles, contacts, evidence collection, and authority. An out-of-date plan is more dangerous than no plan because it misdirects people in a crisis. Update and re-test the affected scenarios."
+      },
+
+      // 4A.2 BIA
+      {
+        id: 'd4-4a2-1', sub: '4a2',
+        scenario: "The IT director wants to set RTO for all systems at 4 hours to be 'safe.'",
+        question: "Why is this approach problematic?",
+        options: [
+          "4 hours is too short.",
+          "RTOs are an output of the BIA conducted with business owners; uniform RTOs ignore actual business impact and tend to over-invest in low-criticality systems while under-investing in high-criticality ones.",
+          "RTOs should be set by IT, not the business.",
+          "RTOs are not part of the BIA."
+        ],
+        answer: 1,
+        explanation: "Uniform RTOs are a classic anti-pattern. Critical revenue systems may need minutes; low-impact internal tools can tolerate days. Setting one RTO for all wastes money on the unimportant and underprotects the important. The business must drive RTO/RPO via BIA."
+      },
+      {
+        id: 'd4-4a2-2', sub: '4a2',
+        scenario: "An order processing system has been quantified by the business at $200K/hour of revenue impact, with reputational damage growing nonlinearly after 4 hours.",
+        question: "Which target is MOST defensible?",
+        options: [
+          "RTO 24 hours, RPO 24 hours.",
+          "RTO 1 hour, RPO 15 minutes.",
+          "RTO 8 hours, RPO 4 hours.",
+          "Targets cannot be set without a control assessment."
+        ],
+        answer: 1,
+        explanation: "With $200K/hour revenue loss and growing reputational damage past 4 hours, an aggressive RTO/RPO is justified. Tighter targets cost more, but the cost of inaction is high. The CISM lens is matching investment to business impact, and the BIA already provides the impact data."
+      },
+
+      // 4A.3 BCP
+      {
+        id: 'd4-4a3-1', sub: '4a3',
+        scenario: "A regional power outage takes down your primary office. The workforce cannot access systems.",
+        question: "Which document PRIMARILY governs the response?",
+        options: [
+          "The disaster recovery plan, since technology is involved.",
+          "The business continuity plan, which addresses how critical business functions continue during disruption — including alternative work locations and remote work strategies.",
+          "The incident response plan.",
+          "The crisis communications plan."
+        ],
+        answer: 1,
+        explanation: "BCP is about keeping the business running — workforce, processes, locations, suppliers. DRP focuses specifically on technology recovery. A power outage that disrupts the workforce is a BCP scenario; technology recovery may also be triggered, but BCP is the umbrella."
+      },
+      {
+        id: 'd4-4a3-2', sub: '4a3',
+        scenario: "Your BCP has not been tested for two years. The CFO asks if testing is really needed.",
+        question: "Which is the MOST persuasive justification?",
+        options: [
+          "Testing is mandated by regulators.",
+          "Untested plans tend to fail under pressure: contacts are stale, dependencies have changed, ownership has shifted, and gaps stay invisible until a real disruption — at which point the cost dwarfs the testing cost.",
+          "Testing is required by ISO 22301.",
+          "Auditors will downgrade the program if testing is missed."
+        ],
+        answer: 1,
+        explanation: "The CISM-aligned argument is operational reality and risk: the plan only works if it has been exercised. Compliance and audit are real, but the strongest case is that untested plans don't work when needed, and the cost of that failure is much greater than testing cost."
+      },
+
+      // 4A.4 DRP
+      {
+        id: 'd4-4a4-1', sub: '4a4',
+        scenario: "Your organization has a documented DRP but has never executed an actual restore from backups for a critical database.",
+        question: "What is the PRIMARY risk?",
+        options: [
+          "The DRP could be improved with more detail.",
+          "Backups that have not been tested by restoration may be silently corrupt, incomplete, or unrestorable in time — a 'backup' that cannot restore is not a backup.",
+          "Restoration testing is too expensive.",
+          "Backups are not part of DRP."
+        ],
+        answer: 1,
+        explanation: "Untested backups are notoriously unreliable: schema changes, encryption keys, missing dependencies, and silent corruption only appear at restoration. The CISM expectation is that recovery is verified by actual restore tests — at minimum periodically and after material change."
+      },
+      {
+        id: 'd4-4a4-2', sub: '4a4',
+        scenario: "Two business units request 'hot site' DR capability for systems with $10K/hour and $1M/hour revenue impact respectively.",
+        question: "What is the MOST appropriate response?",
+        options: [
+          "Approve hot site for both since both have impact.",
+          "Match recovery strategy to business impact: hot site is appropriate for the high-impact system; the lower-impact system likely warrants a less expensive option (warm, cloud restoration, or cold) — based on RTO/RPO and cost.",
+          "Refuse both because hot sites are too expensive.",
+          "Decide by which unit asked first."
+        ],
+        answer: 1,
+        explanation: "Recovery strategy follows BIA. A $1M/hour impact justifies hot site; $10K/hour likely does not. The cost differential between hot and warm/cloud is large, and over-investing on low-impact systems wastes capacity that could protect higher-impact systems."
+      },
+
+      // 4A.5 Classification
+      {
+        id: 'd4-4a5-1', sub: '4a5',
+        scenario: "An analyst initially classifies a phishing email landing as 'low' severity because no one clicked. Two days later, it emerges that one user did click and credentials were used.",
+        question: "What is the PRIMARY remediation to the process?",
+        options: [
+          "Reclassify all phishing as 'high' by default.",
+          "Define classification criteria that account for evolving evidence and require re-classification as scope becomes clearer; an initial 'low' must convert to higher severity when the scope expands.",
+          "Eliminate severity classifications.",
+          "Discipline the analyst."
+        ],
+        answer: 1,
+        explanation: "Severity is not static. Classification criteria must allow — and require — re-rating as new evidence emerges. The procedural fix is making re-classification a defined step (with triggers), not punishing the analyst for having limited evidence at the start."
+      },
+      {
+        id: 'd4-4a5-2', sub: '4a5',
+        scenario: "Two analysts assign different severities to similar incidents on different days.",
+        question: "What is the MOST likely root cause?",
+        options: [
+          "One analyst is more skilled.",
+          "Severity criteria are subjective or under-specified, leading to inconsistent application; documented criteria with examples and calibration sessions reduce this.",
+          "The incident management tool is misconfigured.",
+          "Severity should be determined automatically."
+        ],
+        answer: 1,
+        explanation: "Inconsistency comes from under-specified criteria and lack of calibration. The fix is documented criteria with concrete examples, plus periodic calibration where analysts rate the same scenarios and discuss differences. Automation helps but only if the underlying rules are clear."
+      },
+
+      // 4A.6 Training/Testing
+      {
+        id: 'd4-4a6-1', sub: '4a6',
+        scenario: "Your annual tabletop exercise consistently 'passes' with no significant findings. Real incidents reveal issues every time.",
+        question: "What is the MOST likely problem?",
+        options: [
+          "The team is well-prepared for real incidents.",
+          "The exercises are scoped too narrowly or scripted to a known outcome; injecting realistic complications, stress, and decision points exposes the gaps that real incidents reveal.",
+          "Tabletops are not effective.",
+          "The team should switch to live simulations only."
+        ],
+        answer: 1,
+        explanation: "Exercises that 'always pass' are usually too easy — scripted, predictable, and run with the senior team available. Realistic exercises include surprise injects, missing key personnel, ambiguous evidence, and time pressure. The point is to find gaps before reality does."
+      },
+      {
+        id: 'd4-4a6-2', sub: '4a6',
+        scenario: "A tabletop exercise produces 12 lessons learned. Six months later, none are reflected in the IR plan or runbooks.",
+        question: "What is the PRIMARY corrective action?",
+        options: [
+          "Stop conducting tabletop exercises.",
+          "Track lessons learned as action items with named owners and due dates, integrate them into the plan and runbooks, and verify implementation in the next exercise.",
+          "Have legal sign off on every lesson.",
+          "Hold more tabletop exercises."
+        ],
+        answer: 1,
+        explanation: "Lessons that don't change behavior are theater. Action-item tracking with ownership, due dates, and verification in the next exercise closes the loop. Without this, the same gaps surface repeatedly and the program loses credibility."
+      },
+
+      // 4B.1 Tools
+      {
+        id: 'd4-4b1-1', sub: '4b1',
+        scenario: "During a confirmed compromise of the corporate identity provider, the IR team discovers their incident communication runs through a chat platform federated with the same identity provider.",
+        question: "What is the MOST important capability the program should have?",
+        options: [
+          "A backup chat platform identical to the primary.",
+          "A pre-arranged, tested, out-of-band communication channel that does not depend on the affected systems or identities.",
+          "A vendor support contract for the chat provider.",
+          "A media holding statement."
+        ],
+        answer: 1,
+        explanation: "Out-of-band comms — separate channel, separate auth, often separate device — is non-negotiable for compromises that touch the primary environment. It must be set up and tested before an incident; figuring it out mid-crisis loses time and risks tipping off the attacker."
+      },
+      {
+        id: 'd4-4b1-2', sub: '4b1',
+        scenario: "Your IR team uses a SIEM, an EDR, a ticketing system, a chat platform, and email — none of which integrate. Coordinating during incidents wastes time and creates handoff errors.",
+        question: "What is the MOST appropriate strategic improvement?",
+        options: [
+          "Buy a single-vendor stack to replace everything.",
+          "Implement integration (API, SOAR) and a unified case management view so investigators have context across tools without manual copy-paste.",
+          "Eliminate the SIEM.",
+          "Hand off coordination to an MSSP."
+        ],
+        answer: 1,
+        explanation: "The right pattern is integration and unified case management, not vendor consolidation for its own sake. SOAR, ticketing, and case-driven views reduce handoff errors and time wasted on context switching. Replacing everything has its own risk and cost."
+      },
+
+      // 4B.2 Investigation
+      {
+        id: 'd4-4b2-1', sub: '4b2',
+        scenario: "An analyst finds a suspicious process on a laptop, copies the disk to a network share, and powers down the machine to 'preserve evidence.'",
+        question: "What was the PRIMARY mistake?",
+        options: [
+          "Copying to a network share.",
+          "Powering down lost volatile evidence (memory, network connections, running processes) before it was captured; the order of volatility was reversed.",
+          "Investigating without a warrant.",
+          "Using a network share instead of an external drive."
+        ],
+        answer: 1,
+        explanation: "Order of volatility: capture memory and network state before disk and archives. Powering down loses RAM contents, which often contain decryption keys, malware indicators, and active connections. Disk imaging should follow volatile capture, not precede a power-off."
+      },
+      {
+        id: 'd4-4b2-2', sub: '4b2',
+        scenario: "An IR investigation has confirmed malware on three workstations. The lead investigator wants to declare the incident contained.",
+        question: "What is the PRIMARY risk in declaring containment now?",
+        options: [
+          "Three workstations is below the reporting threshold.",
+          "Scope may be larger than confirmed: lateral movement, persistence, exfiltration, and additional affected hosts may exist but not yet be discovered. Containment without full scoping risks re-emergence.",
+          "Containment requires legal approval.",
+          "Three workstations is too many to contain."
+        ],
+        answer: 1,
+        explanation: "Underscoping is the most common investigation failure. Confirmed scope is a floor, not a ceiling. Before containment, evaluate lateral movement, persistence, account compromise, and exfiltration. Premature containment reassures everyone — until the attacker re-emerges from the part you missed."
+      },
+
+      // 4B.3 Containment
+      {
+        id: 'd4-4b3-1', sub: '4b3',
+        scenario: "An attacker has a foothold in a development environment, sending probing traffic to production. Investigators want to monitor the attacker for intelligence; the business owner wants to isolate immediately.",
+        question: "What is the BEST way to resolve this?",
+        options: [
+          "Defer to the business owner because it is their environment.",
+          "Defer to the investigators because forensic value is paramount.",
+          "Apply the IR plan's pre-defined decision criteria and escalate to the incident commander; the decision balances forensic value against potential damage and is not made unilaterally during the incident.",
+          "Continue monitoring while seeking executive approval over email."
+        ],
+        answer: 2,
+        explanation: "Containment vs. observation is a classic incident decision and must follow predetermined criteria with the incident commander making the call. Unilateral decisions during incidents create bad outcomes; email approvals are too slow. The plan should have addressed this scenario in advance."
+      },
+      {
+        id: 'd4-4b3-2', sub: '4b3',
+        scenario: "Short-term containment of a compromised account has been performed (account disabled, sessions revoked). The investigator now considers long-term containment.",
+        question: "Which is MOST representative of long-term containment?",
+        options: [
+          "Renaming the affected user.",
+          "Forcing password reset on every user as a precaution.",
+          "Rebuilding affected hosts from clean baselines, rotating affected secrets, hardening the underlying weakness that allowed the compromise, and segmenting to prevent recurrence.",
+          "Adding the IoCs to the threat intel feed."
+        ],
+        answer: 2,
+        explanation: "Long-term containment addresses the underlying weakness, not just the symptom: rebuild, rotate secrets, harden, segment. Disabling the account is short-term. Force-resetting every user is reactive theater without addressing the root cause; IoCs are detection, not containment."
+      },
+
+      // 4B.4 Communications
+      {
+        id: 'd4-4b4-1', sub: '4b4',
+        scenario: "A confirmed breach affects EU customer personal data. The team identified the breach 30 hours ago.",
+        question: "What is the MOST relevant external notification consideration?",
+        options: [
+          "Wait until containment is complete before notifying anyone.",
+          "GDPR requires notification of the supervisory authority within 72 hours of becoming aware of the breach where feasible; engage legal/privacy immediately to scope and prepare the notification.",
+          "Notify the press first to control the narrative.",
+          "Notify only customers, not regulators, until investigation completes."
+        ],
+        answer: 1,
+        explanation: "Under GDPR Article 33, notification to the supervisory authority is required within 72 hours of awareness, where feasible — not after investigation completes. Legal and privacy must be engaged immediately to scope what is known, avoid over- or under-disclosure, and meet the deadline. Other obligations (state laws, contracts) may also apply."
+      },
+      {
+        id: 'd4-4b4-2', sub: '4b4',
+        scenario: "During an active incident, multiple executives and team members are speaking with the press independently with conflicting messages.",
+        question: "What is the PRIMARY remediation?",
+        options: [
+          "Allow each executive to speak to their area of expertise.",
+          "Designate a single authoritative spokesperson, route all external inquiries through them, brief executives on approved messaging, and use pre-approved templates.",
+          "Refuse all media requests.",
+          "Delegate all communications to legal."
+        ],
+        answer: 1,
+        explanation: "External communications during incidents must be controlled and consistent. A single spokesperson, approved messaging, and routed inquiries prevent contradictory statements that create legal and reputational exposure. Pre-approved templates and a defined chain are part of IR plan readiness."
+      },
+
+      // 4B.5 Eradication and Recovery
+      {
+        id: 'd4-4b5-1', sub: '4b5',
+        scenario: "A ransomware incident appears resolved. Operations wants to restore from backup and resume normal operations within 24 hours.",
+        question: "What is the MOST critical step before declaring recovery?",
+        options: [
+          "Verifying that the eradication was complete: persistence mechanisms removed, attacker access revoked, root cause addressed, and a clean baseline confirmed before restoring services.",
+          "Issuing a press release.",
+          "Filing an insurance claim.",
+          "Publishing a post-incident summary."
+        ],
+        answer: 0,
+        explanation: "Restoring from backup before eradication risks restoring the same compromise. The attacker may have implanted persistence in backed-up images, or retain access to the rebuilt environment. Recovery follows verified eradication; otherwise re-emergence is likely."
+      },
+      {
+        id: 'd4-4b5-2', sub: '4b5',
+        scenario: "After recovery, the team disables enhanced monitoring to 'return to normal' and reduce alert volume.",
+        question: "What is the PRIMARY concern?",
+        options: [
+          "Enhanced monitoring saves money.",
+          "Heightened post-incident monitoring is intentional: it catches re-entry, persistence not yet found, and validates recovery. Standing it down too early creates a window for the attacker to return undetected.",
+          "Monitoring should never be heightened.",
+          "Alert volume should be the primary consideration."
+        ],
+        answer: 1,
+        explanation: "Heightened monitoring after an incident is a control, not noise. Re-emergence and missed persistence are common. The right approach is a defined elevated-monitoring period with criteria for returning to baseline once confidence is established and any newly discovered indicators are followed up."
+      },
+
+      // 4B.6 Post-incident review
+      {
+        id: 'd4-4b6-1', sub: '4b6',
+        scenario: "After a serious incident, executives demand to know who is responsible for the failure so accountability can be enforced.",
+        question: "What is the MOST appropriate framing for the post-incident review?",
+        options: [
+          "Identify the individual at fault and apply consequences.",
+          "Conduct a blameless review focused on systemic causes (process, tooling, training, ownership, governance), document action items, and address accountability separately if warranted through HR/management — not in the technical review.",
+          "Skip the review since accountability has been assigned.",
+          "Have HR run the review."
+        ],
+        answer: 1,
+        explanation: "Blameless reviews surface real causes; blame-driven reviews surface scapegoats and hide useful information. Systemic causes — almost always the dominant factor — get fixed when people aren't afraid to talk. Accountability for genuine misconduct is handled outside the review, through management/HR."
+      },
+      {
+        id: 'd4-4b6-2', sub: '4b6',
+        scenario: "Post-incident reviews are completed for every major incident, but the same root causes appear repeatedly across reviews.",
+        question: "What does this MOST likely indicate?",
+        options: [
+          "The reviews are correctly identifying root causes.",
+          "Action items are not being implemented or tracked to closure, so identified causes recur. The review process is sound; the follow-through is the gap.",
+          "Different reviews have different teams.",
+          "The same root cause cannot apply to multiple incidents."
+        ],
+        answer: 1,
+        explanation: "Recurring root causes mean the system isn't learning. Action item tracking, ownership, due dates, and verification of effectiveness must close the loop. A review that identifies issues but produces no durable change is a process artifact, not a control improvement."
+      }
+    ];
+
+    document.addEventListener('DOMContentLoaded', function () {
+      window.CISM.render(QUESTIONS, {
+        '4a1': 'qs-4a1', '4a2': 'qs-4a2', '4a3': 'qs-4a3',
+        '4a4': 'qs-4a4', '4a5': 'qs-4a5', '4a6': 'qs-4a6',
+        '4b1': 'qs-4b1', '4b2': 'qs-4b2', '4b3': 'qs-4b3',
+        '4b4': 'qs-4b4', '4b5': 'qs-4b5', '4b6': 'qs-4b6'
+      });
+    });
+  </script>
+</body>
+</html>

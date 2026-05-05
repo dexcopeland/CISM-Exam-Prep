@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Domain 2: Information Security Risk Management — CISM Exam Prep</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body data-module-slug="domain-2">
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="brand">CISM Exam Prep <span class="badge">Study Guide</span></a>
+      <nav class="nav">
+        <a href="../index.html">Home</a>
+        <a href="domain-1-governance.html">D1 Governance</a>
+        <a href="domain-2-risk.html" class="active">D2 Risk</a>
+        <a href="domain-3-program.html">D3 Program</a>
+        <a href="domain-4-incident.html">D4 Incident</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div style="color: var(--accent); font-weight: 600; letter-spacing: 1px; font-size: .8rem; text-transform: uppercase;">Domain 2 · ~20% of exam</div>
+      <h1 style="margin-top: 6px;">Information Security Risk Management</h1>
+      <p style="color: var(--muted);">Manage information risk to an acceptable level based on risk appetite, in order to meet organizational goals and objectives.</p>
+    </section>
+
+    <div class="toc">
+      <h4>In this module</h4>
+      <ol>
+        <li><a href="#sub-2a1">2A.1 Emerging Risk and Threat Landscape</a></li>
+        <li><a href="#sub-2a2">2A.2 Vulnerability and Control Deficiency Analysis</a></li>
+        <li><a href="#sub-2a3">2A.3 Risk Assessment and Analysis</a></li>
+        <li><a href="#sub-2b1">2B.1 Risk Treatment / Risk Response Options</a></li>
+        <li><a href="#sub-2b2">2B.2 Risk and Control Ownership</a></li>
+        <li><a href="#sub-2b3">2B.3 Risk Monitoring and Reporting</a></li>
+      </ol>
+    </div>
+
+    <section class="submodule" id="sub-2a1">
+      <h3>2A.1 Emerging Risk and Threat Landscape <span class="tag">Part A · Risk Assessment</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>A threat exploits a vulnerability to cause harm; risk is the potential for that harm given likelihood and impact.</li>
+          <li>Sources of intelligence: vendors, ISACs, government feeds, peers, internal telemetry. Quality and relevance beat volume.</li>
+          <li>Emerging risk monitoring should feed back into risk assessment — not produce parallel reports nobody acts on.</li>
+          <li>Distinguish inherent risk (no controls) from current risk (with existing controls) from residual risk (after planned treatment).</li>
+        </ul>
+      </div>
+      <div id="qs-2a1"></div>
+    </section>
+
+    <section class="submodule" id="sub-2a2">
+      <h3>2A.2 Vulnerability and Control Deficiency Analysis <span class="tag">Part A · Risk Assessment</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Vulnerabilities are weaknesses; control deficiencies are missing or ineffective controls. They are not synonymous.</li>
+          <li>A vulnerability without a credible threat may be low risk; a vulnerability in a high-impact system with active threats is high risk. Always evaluate in context.</li>
+          <li>Control deficiencies are identified through testing (technical scans, control walkthroughs, audits, exercises) and through incidents.</li>
+          <li>Don't conflate the count of vulnerabilities with risk. CVSS scores are inputs, not the answer.</li>
+        </ul>
+      </div>
+      <div id="qs-2a2"></div>
+    </section>
+
+    <section class="submodule" id="sub-2a3">
+      <h3>2A.3 Risk Assessment and Analysis <span class="tag">Part A · Risk Assessment</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Risk = function of asset value, threat, vulnerability, likelihood, and impact. Use a consistent methodology so results are comparable.</li>
+          <li>Qualitative methods (heat maps, scales) are fast and good for prioritization. Quantitative methods (ALE, FAIR) are stronger for investment decisions but require data.</li>
+          <li>Key formulas: SLE = AV × EF; ALE = SLE × ARO. Useful for cost–benefit framing.</li>
+          <li>The result is a prioritized risk register — not a list of vulnerabilities — that drives treatment decisions.</li>
+        </ul>
+      </div>
+      <div id="qs-2a3"></div>
+    </section>
+
+    <section class="submodule" id="sub-2b1">
+      <h3>2B.1 Risk Treatment / Risk Response Options <span class="tag">Part B · Risk Response</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Four responses: <strong>Mitigate</strong> (reduce), <strong>Transfer</strong> (e.g., insurance, contract), <strong>Avoid</strong> (eliminate the activity), <strong>Accept</strong> (formally acknowledge and bear).</li>
+          <li>Transfer reduces financial impact but rarely transfers reputational or regulatory accountability. Insurance is not a substitute for controls.</li>
+          <li>Acceptance must be explicit, time-bound, and approved by an appropriate risk owner — not implicit.</li>
+          <li>Compensating controls are valid when the primary control is impractical, but they must achieve equivalent risk reduction.</li>
+        </ul>
+      </div>
+      <div id="qs-2b1"></div>
+    </section>
+
+    <section class="submodule" id="sub-2b2">
+      <h3>2B.2 Risk and Control Ownership <span class="tag">Part B · Risk Response</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Risk owner = the business leader accountable for the outcome of the risk (and authorized to accept it).</li>
+          <li>Control owner = the person responsible for designing, operating, and improving a specific control. Often different from the risk owner.</li>
+          <li>The security manager facilitates and advises but does not own business risks. Owning the risk register process ≠ owning each risk.</li>
+          <li>Without explicit ownership, risks linger and acceptance defaults to nobody — the worst outcome.</li>
+        </ul>
+      </div>
+      <div id="qs-2b2"></div>
+    </section>
+
+    <section class="submodule" id="sub-2b3">
+      <h3>2B.3 Risk Monitoring and Reporting <span class="tag">Part B · Risk Response</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Reporting must be tailored to audience: board (strategic, trends), executives (status of top risks vs. appetite), operations (control performance).</li>
+          <li>Key Risk Indicators (KRIs) are leading indicators tied to specific risks; thresholds trigger escalation. KPIs measure control performance.</li>
+          <li>Aggregate risk view, residual risk vs. appetite, and movement over time are more decision-useful than raw risk counts.</li>
+          <li>Risks must be re-assessed when significant changes occur — new product, M&amp;A, regulation, threat, or material incident.</li>
+        </ul>
+      </div>
+      <div id="qs-2b3"></div>
+    </section>
+
+    <div class="score-bar" id="score-bar">
+      <span class="progress">0 of 0 answered</span>
+      <span class="score">0 / 0 correct</span>
+      <button id="reset-module" type="button">Reset module</button>
+    </div>
+
+    <div class="module-nav">
+      <a href="domain-1-governance.html">← Domain 1: Governance</a>
+      <a href="domain-3-program.html">Domain 3: Program →</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">CISM Exam Prep · Domain 2 of 4</div>
+  </footer>
+
+  <script src="../assets/js/quiz.js"></script>
+  <script>
+    const QUESTIONS = [
+      // 2A.1 Emerging Risk and Threat Landscape
+      {
+        id: 'd2-2a1-1', sub: '2a1',
+        scenario: "A threat intelligence vendor reports active exploitation of a vulnerability in a JavaScript library. Your developers say the library is used in dozens of internal apps but most are not internet-facing.",
+        question: "What should the security manager do FIRST?",
+        options: [
+          "Order an immediate patch of every instance regardless of exposure.",
+          "Determine which uses are exposed and which assets are affected, then assess risk based on exploitability and impact in your environment.",
+          "Block all use of the library in source repositories.",
+          "Wait for the next quarterly vulnerability scan."
+        ],
+        answer: 1,
+        explanation: "Threat intelligence is contextualized through your asset and exposure data. Risk is a function of likelihood (which depends on exposure) and impact in your environment, not raw vendor severity. Acting before contextualization wastes capacity and can miss the truly exposed assets."
+      },
+      {
+        id: 'd2-2a1-2', sub: '2a1',
+        scenario: "Your CIO forwards a news article about a novel ransomware group and asks: 'Are we ready for this?'",
+        question: "What is the BEST response?",
+        options: [
+          "Provide a confidence statement based on existing controls and current intel.",
+          "Map the group's known tactics, techniques, and procedures (TTPs) against your control coverage and detection capability, then report gaps and proposed actions.",
+          "Recommend purchasing the vendor product mentioned in the article.",
+          "Escalate to the incident response retainer to investigate."
+        ],
+        answer: 1,
+        explanation: "A defensible answer requires mapping the threat actor's TTPs to your controls and detections (e.g., MITRE ATT&CK mapping), then identifying gaps. Confidence statements without analysis are not credible; tool purchases without gap analysis are premature; engaging IR is for actual incidents."
+      },
+      {
+        id: 'd2-2a1-3', sub: '2a1',
+        scenario: "An emerging-risk dashboard shows 47 'critical' threats this month. Operations cannot keep up.",
+        question: "What is the PRIMARY problem with the current process?",
+        options: [
+          "The team is under-resourced and needs more headcount.",
+          "Threat severity is not being filtered through asset relevance, control coverage, and business impact, producing alert fatigue rather than decision-useful risk.",
+          "The intel vendor should be replaced.",
+          "The dashboard should aggregate to a single number."
+        ],
+        answer: 1,
+        explanation: "Volume is a symptom, not the disease. Threats become risks only when filtered through your assets, exposure, and controls. Without that contextualization, a high-volume feed creates fatigue and obscures the real top risks. The fix is the process, not headcount or vendors."
+      },
+
+      // 2A.2 Vulnerability and Control Deficiency Analysis
+      {
+        id: 'd2-2a2-1', sub: '2a2',
+        scenario: "A CVSS 9.8 vulnerability is found in an internal HR analytics tool used by three people on an isolated network with no external access. Operations wants to defer the patch behind a major financial system upgrade.",
+        question: "How should the risk be characterized?",
+        options: [
+          "Critical, because CVSS 9.8 is critical.",
+          "Risk depends on threat exposure and business impact; here, low likelihood and limited impact may justify deferring with documented risk acceptance.",
+          "Critical, because patch SLAs are based on CVSS.",
+          "Negligible, because the network is isolated."
+        ],
+        answer: 1,
+        explanation: "CVSS measures technical severity, not your contextual risk. Low exposure and low impact reduce the actual risk. Deferral is acceptable if the risk owner formally accepts it with timing and conditions documented. 'Negligible' is too dismissive — isolation is a control that can fail."
+      },
+      {
+        id: 'd2-2a2-2', sub: '2a2',
+        scenario: "An audit finds that user access reviews are documented in the policy but not consistently performed. The policy itself is sound.",
+        question: "What kind of issue is this PRIMARILY?",
+        options: [
+          "A vulnerability in the access management system.",
+          "A control deficiency — the control as designed is not operating effectively.",
+          "A policy gap that requires policy revision.",
+          "An audit scoping error."
+        ],
+        answer: 1,
+        explanation: "This is a textbook control deficiency: the design is adequate, the operation is not. Distinguishing design vs. operating effectiveness matters because the remediation differs (operational discipline and ownership vs. policy or system change)."
+      },
+      {
+        id: 'd2-2a2-3', sub: '2a2',
+        scenario: "You are presenting deficiencies to senior management. The list contains 200 items from scans, audits, pen tests, and self-assessments.",
+        question: "What is the BEST way to present this for executive decision-making?",
+        options: [
+          "Provide the full list sorted by CVSS or audit severity.",
+          "Aggregate deficiencies into the underlying business risks they contribute to and present those risks against the appetite.",
+          "Present the top 10 by count of occurrences.",
+          "Provide a remediation status percentage and move on."
+        ],
+        answer: 1,
+        explanation: "Executives decide on risks, not deficiencies. Aggregate deficiencies into the business risks they support and report movement against appetite. The detail is for operational owners; the executive view should enable decisions on priority, funding, and acceptance."
+      },
+
+      // 2A.3 Risk Assessment and Analysis
+      {
+        id: 'd2-2a3-1', sub: '2a3',
+        scenario: "Two risk assessments of the same system, by two different teams, produced very different ratings. Senior management is losing confidence in the program.",
+        question: "What is the PRIMARY remediation?",
+        options: [
+          "Rerun both assessments and average the results.",
+          "Adopt and consistently apply a single risk methodology with documented criteria, training, and calibration sessions.",
+          "Use only quantitative methods to remove subjectivity.",
+          "Outsource risk assessments to a third party."
+        ],
+        answer: 1,
+        explanation: "Inconsistent ratings come from inconsistent methodology. The fix is a single, documented methodology with criteria for likelihood and impact, plus calibration to align rater judgment. Quantitative methods help but require data and don't fix methodology gaps; outsourcing only relocates the same problem."
+      },
+      {
+        id: 'd2-2a3-2', sub: '2a3',
+        scenario: "An asset is valued at $1,000,000. A specific threat would cause a 40% loss if realized. It is expected to occur once every five years.",
+        question: "What is the Annual Loss Expectancy (ALE)?",
+        options: [
+          "$40,000",
+          "$80,000",
+          "$200,000",
+          "$400,000"
+        ],
+        answer: 1,
+        explanation: "SLE = AV × EF = $1,000,000 × 0.40 = $400,000. ARO = 1/5 = 0.2. ALE = SLE × ARO = $400,000 × 0.2 = $80,000."
+      },
+      {
+        id: 'd2-2a3-3', sub: '2a3',
+        scenario: "Leadership asks the security manager whether to use qualitative or quantitative risk analysis for an upcoming acquisition.",
+        question: "Which approach is MOST appropriate as a starting point?",
+        options: [
+          "Quantitative only — leadership needs hard numbers for an acquisition.",
+          "Qualitative first to scope and prioritize, then targeted quantitative analysis on the highest-impact risks where data supports it.",
+          "Qualitative only — quantitative is too slow and unreliable.",
+          "Skip the assessment and rely on the acquisition due diligence."
+        ],
+        answer: 1,
+        explanation: "Qualitative is fast and good for prioritization across many risks; quantitative is more rigorous but data-hungry. The pragmatic combination — qualitative scoping followed by quantitative deep-dive on the top risks — is what most mature programs do, and what the CISM literature recommends."
+      },
+
+      // 2B.1 Risk Treatment
+      {
+        id: 'd2-2b1-1', sub: '2b1',
+        scenario: "The CFO suggests buying cyber insurance to address a high-rated ransomware risk so 'we don't need to spend more on controls.'",
+        question: "How should the security manager respond?",
+        options: [
+          "Agree — insurance transfers the risk to the carrier.",
+          "Insurance transfers some financial loss but does not transfer operational, regulatory, or reputational impact, and policies typically require demonstrated controls. It complements controls; it does not replace them.",
+          "Reject insurance entirely as it is not a real control.",
+          "Defer until the next budget cycle."
+        ],
+        answer: 1,
+        explanation: "Transfer addresses financial impact, partially. It does not address operational disruption, regulatory penalties, or reputational damage, and most carriers require minimum control standards as a condition of coverage. Insurance is a complement to mitigation, not a substitute."
+      },
+      {
+        id: 'd2-2b1-2', sub: '2b1',
+        scenario: "A business unit cannot meet a control requirement (privileged session monitoring on a legacy system) because the vendor will not support it.",
+        question: "What is the MOST appropriate next step?",
+        options: [
+          "Force the control regardless and accept the operational impact.",
+          "Identify compensating controls that achieve equivalent risk reduction (e.g., enhanced logging, just-in-time access, increased review cadence) and document the compensating control set with the risk owner's approval.",
+          "Document a permanent risk acceptance.",
+          "Replace the legacy system before doing anything else."
+        ],
+        answer: 1,
+        explanation: "Compensating controls are the right pattern when the primary control is not feasible — provided they achieve equivalent risk reduction and are explicitly documented. Permanent acceptance bypasses the analysis; replacement may be warranted but is not the immediate move; forcing the control breaks the business."
+      },
+      {
+        id: 'd2-2b1-3', sub: '2b1',
+        scenario: "A high risk has been formally accepted by a senior business owner with documented rationale and a one-year expiration.",
+        question: "What is the security manager's responsibility going forward?",
+        options: [
+          "None — accepted risks are off the security manager's plate.",
+          "Track the acceptance, monitor for material change in conditions, and trigger reassessment before expiration or upon a triggering event.",
+          "Override the acceptance if the risk worsens.",
+          "Document the risk as resolved in the risk register."
+        ],
+        answer: 1,
+        explanation: "Acceptance is not closure. The security manager monitors the risk, ensures conditions don't change materially, and forces a fresh decision at expiration or on a triggering event (incident, regulatory change, asset change). Acceptance also remains visible on the risk register; it is not removed."
+      },
+
+      // 2B.2 Risk and Control Ownership
+      {
+        id: 'd2-2b2-1', sub: '2b2',
+        scenario: "A risk in the register reads: 'Risk owner: Information Security Manager.'",
+        question: "Why is this a problem?",
+        options: [
+          "Security managers should not be listed in the risk register.",
+          "Risk ownership belongs to the business leader accountable for the affected outcome and authorized to accept the risk; the security manager is rarely that person.",
+          "Risk owners must be C-level only.",
+          "Only risk committee members can be risk owners."
+        ],
+        answer: 1,
+        explanation: "The security manager facilitates risk management and may own controls within the security function, but business risks are owned by the business leader who is accountable for outcomes and authorized to accept residual risk. Listing security as the risk owner is a common but corrosive anti-pattern."
+      },
+      {
+        id: 'd2-2b2-2', sub: '2b2',
+        scenario: "A privileged access management (PAM) control protects ERP. The ERP application is owned by the CFO. The PAM platform is operated by IT identity engineering.",
+        question: "Who is the control owner for PAM as it applies to ERP, and who is the risk owner for unauthorized ERP access?",
+        options: [
+          "The CISO is both control owner and risk owner.",
+          "IT identity engineering is the control owner; the CFO is the risk owner.",
+          "The CFO is both the control owner and the risk owner.",
+          "The vendor of the PAM platform is the control owner."
+        ],
+        answer: 1,
+        explanation: "Control owner = who runs the control (IT identity engineering). Risk owner = who is accountable for the outcome (the CFO, owner of ERP). These are usually different roles; conflating them either burdens IT with business decisions or burdens the business with operational duties."
+      },
+      {
+        id: 'd2-2b2-3', sub: '2b2',
+        scenario: "Several risks in the register have no named owner. They have lingered for over a year.",
+        question: "What is the MOST important corrective action?",
+        options: [
+          "Delete the risks from the register to clean it up.",
+          "Have the security manager become the default owner.",
+          "Escalate the unowned risks to senior management for owner assignment, with explicit accountability and timelines.",
+          "Re-rate the risks as low so they fall off the dashboard."
+        ],
+        answer: 2,
+        explanation: "Unowned risks are the worst kind: nobody is accountable, so nothing happens. Escalation forces senior management to assign accountability. Defaulting ownership to security creates the same anti-pattern. Deleting or down-rating risks to make them disappear is the opposite of risk management."
+      },
+
+      // 2B.3 Risk Monitoring and Reporting
+      {
+        id: 'd2-2b3-1', sub: '2b3',
+        scenario: "The board asks for a quarterly information risk report. The security team currently produces a 60-page operational report.",
+        question: "What is the BEST way to adapt the report for the board?",
+        options: [
+          "Send the existing report; the board can read what is relevant.",
+          "Produce a short report focused on top risks, residual risk vs. appetite, trend over time, and material changes — backed by appendices for detail.",
+          "Replace it with a single risk score number.",
+          "Use the same format but reduce font size to fit fewer pages."
+        ],
+        answer: 1,
+        explanation: "Boards want decision-useful, strategic information: top risks, residual vs. appetite, trends, and what changed. The detail belongs in operational reporting and appendices. Forwarding the operational report shifts the analytical work onto the board; a single score hides too much."
+      },
+      {
+        id: 'd2-2b3-2', sub: '2b3',
+        scenario: "A KRI for 'failed login attempts on privileged accounts per week' is currently green, but credentials have been seen for sale on the dark web for several of those accounts.",
+        question: "What does this MOST likely indicate?",
+        options: [
+          "The control is effective and no action is needed.",
+          "The KRI is not measuring the actual risk it was intended to detect; the metric should be reviewed and likely supplemented or replaced.",
+          "The threat intel report is wrong.",
+          "Login attempts should be re-thresholded to red regardless of trend."
+        ],
+        answer: 1,
+        explanation: "A KRI that is green during a real risk event is a metrics design problem. Failed-login counts won't catch credentials that are reused successfully elsewhere. The right move is to revisit the KRI and add complementary indicators (e.g., credential exposure feeds, anomalous successful logins)."
+      },
+      {
+        id: 'd2-2b3-3', sub: '2b3',
+        scenario: "After a significant business change (a new digital product launch), the existing risk register has not been updated in eight months.",
+        question: "What should the security manager do?",
+        options: [
+          "Wait for the next annual risk review.",
+          "Trigger a targeted reassessment focused on the new product's assets, processes, and threat exposure, and update the register.",
+          "Accept the risks of the new product as inheriting from the prior register.",
+          "Defer until the product reaches a stable state."
+        ],
+        answer: 1,
+        explanation: "Significant change is a triggering event for reassessment. The new product introduces new assets, attack surface, and obligations that the existing register doesn't reflect. Annual cadences are floors, not ceilings; risk management is event-driven as well as periodic."
+      }
+    ];
+
+    document.addEventListener('DOMContentLoaded', function () {
+      window.CISM.render(QUESTIONS, {
+        '2a1': 'qs-2a1',
+        '2a2': 'qs-2a2',
+        '2a3': 'qs-2a3',
+        '2b1': 'qs-2b1',
+        '2b2': 'qs-2b2',
+        '2b3': 'qs-2b3'
+      });
+    });
+  </script>
+</body>
+</html>
