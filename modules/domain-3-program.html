@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Domain 3: Information Security Program — CISM Exam Prep</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body data-module-slug="domain-3">
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="brand">CISM Exam Prep <span class="badge">Study Guide</span></a>
+      <nav class="nav">
+        <a href="../index.html">Home</a>
+        <a href="domain-1-governance.html">D1 Governance</a>
+        <a href="domain-2-risk.html">D2 Risk</a>
+        <a href="domain-3-program.html" class="active">D3 Program</a>
+        <a href="domain-4-incident.html">D4 Incident</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div style="color: var(--accent); font-weight: 600; letter-spacing: 1px; font-size: .8rem; text-transform: uppercase;">Domain 3 · ~33% of exam</div>
+      <h1 style="margin-top: 6px;">Information Security Program</h1>
+      <p style="color: var(--muted);">Develop and maintain an information security program that identifies, manages, and protects the organization's assets while aligning to and supporting organizational goals and objectives.</p>
+    </section>
+
+    <div class="toc">
+      <h4>In this module</h4>
+      <ol>
+        <li><a href="#sub-3a1">3A.1 Program Resources (people, process, technology)</a></li>
+        <li><a href="#sub-3a2">3A.2 Information Asset Identification and Classification</a></li>
+        <li><a href="#sub-3a3">3A.3 Industry Standards and Frameworks</a></li>
+        <li><a href="#sub-3a4">3A.4 Policies, Procedures, and Guidelines</a></li>
+        <li><a href="#sub-3a5">3A.5 Program Metrics</a></li>
+        <li><a href="#sub-3b1">3B.1 Control Design and Selection</a></li>
+        <li><a href="#sub-3b2">3B.2 Control Implementation and Integrations</a></li>
+        <li><a href="#sub-3b3">3B.3 Control Testing and Evaluation</a></li>
+        <li><a href="#sub-3b4">3B.4 Security Awareness and Training</a></li>
+        <li><a href="#sub-3b5">3B.5 Management of External Services</a></li>
+        <li><a href="#sub-3b6">3B.6 Program Communications and Reporting</a></li>
+      </ol>
+    </div>
+
+    <section class="submodule" id="sub-3a1">
+      <h3>3A.1 Program Resources — People, Process, Technology <span class="tag">Part A · Program Development</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>People: skills mix matters more than headcount. Plan for analyst, engineering, governance, and risk capabilities.</li>
+          <li>Process: documented, repeatable, measurable. Maturity models (e.g., CMMI) help calibrate where to invest.</li>
+          <li>Technology: a means to support process, not a substitute. Tooling beyond process maturity creates shelfware.</li>
+          <li>Sourcing options: insource, outsource, co-source, managed service. Pick by capability gap, cost, and strategic value, not by trend.</li>
+        </ul>
+      </div>
+      <div id="qs-3a1"></div>
+    </section>
+
+    <section class="submodule" id="sub-3a2">
+      <h3>3A.2 Information Asset Identification and Classification <span class="tag">Part A · Program Development</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>You can't protect what you don't know exists. The asset inventory is foundational and must be maintained.</li>
+          <li>Classification (e.g., Public / Internal / Confidential / Restricted) drives required controls. Schemes must be simple enough to actually be applied.</li>
+          <li>Asset/data owners assign classifications; security defines the scheme and validates application.</li>
+          <li>Inventory must include data, systems, applications, and the relationships between them — not just hosts.</li>
+        </ul>
+      </div>
+      <div id="qs-3a2"></div>
+    </section>
+
+    <section class="submodule" id="sub-3a3">
+      <h3>3A.3 Industry Standards and Frameworks <span class="tag">Part A · Program Development</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Frameworks and standards provide a structure to design and operate the program; they are not the goal.</li>
+          <li>Common control catalogs: ISO/IEC 27002, NIST SP 800-53, CIS Controls, Cloud Controls Matrix.</li>
+          <li>Tailoring the catalog to your context, threat model, and risk appetite is required — adopting all controls verbatim leads to over-engineering.</li>
+          <li>Use one primary control set and map others into it to avoid duplication.</li>
+        </ul>
+      </div>
+      <div id="qs-3a3"></div>
+    </section>
+
+    <section class="submodule" id="sub-3a4">
+      <h3>3A.4 Policies, Procedures, and Guidelines <span class="tag">Part A · Program Development</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li><strong>Policy</strong>: management's mandatory direction (the "what" and "why"). Approved by senior management.</li>
+          <li><strong>Standard</strong>: mandatory specifics that implement policy (e.g., minimum password length).</li>
+          <li><strong>Procedure</strong>: step-by-step instructions to operate a control.</li>
+          <li><strong>Guideline</strong>: recommended, non-mandatory practices.</li>
+          <li>Policies must be reviewed periodically and on material change (regulatory, business, technology). Exceptions are formal, time-bound, and tracked.</li>
+        </ul>
+      </div>
+      <div id="qs-3a4"></div>
+    </section>
+
+    <section class="submodule" id="sub-3a5">
+      <h3>3A.5 Program Metrics <span class="tag">Part A · Program Development</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Metrics must be aligned to objectives, measurable, repeatable, and decision-useful. Vanity metrics waste credibility.</li>
+          <li>Distinguish KPIs (control performance), KRIs (risk indicators), and KGIs (goal indicators / outcomes).</li>
+          <li>Audience matters: operational, tactical, and strategic dashboards have different metrics.</li>
+          <li>Always include a target and a baseline; a number without context is not a metric.</li>
+        </ul>
+      </div>
+      <div id="qs-3a5"></div>
+    </section>
+
+    <section class="submodule" id="sub-3b1">
+      <h3>3B.1 Control Design and Selection <span class="tag">Part B · Program Management</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Control selection follows from risk treatment decisions, not the other way around.</li>
+          <li>Defense in depth: layered, complementary controls so single failures don't cascade.</li>
+          <li>Control types: preventive, detective, corrective, deterrent, compensating, recovery. Mix them based on risk.</li>
+          <li>Cost of a control should be commensurate with the risk reduced. Watch for over-engineered or under-powered controls.</li>
+        </ul>
+      </div>
+      <div id="qs-3b1"></div>
+    </section>
+
+    <section class="submodule" id="sub-3b2">
+      <h3>3B.2 Control Implementation and Integrations <span class="tag">Part B · Program Management</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Integrate controls into business processes and the SDLC — bolt-on controls are bypassed and resented.</li>
+          <li>Change management governs control changes; emergency changes have a defined back-out and post-review.</li>
+          <li>"Secure by default" beats "secure by exception" — make the default path the safe path.</li>
+          <li>Pilot, measure, then scale. Big-bang rollouts are high-risk for both operations and credibility.</li>
+        </ul>
+      </div>
+      <div id="qs-3b2"></div>
+    </section>
+
+    <section class="submodule" id="sub-3b3">
+      <h3>3B.3 Control Testing and Evaluation <span class="tag">Part B · Program Management</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Test design effectiveness (is the control well-designed?) and operating effectiveness (does it actually work?) — both, regularly.</li>
+          <li>Methods: control walkthroughs, inquiry, inspection, observation, re-performance, automated assurance.</li>
+          <li>Independence increases the value of testing. Internal audit is more independent than self-assessment.</li>
+          <li>Findings get documented, ranked by risk, owned, and tracked to closure.</li>
+        </ul>
+      </div>
+      <div id="qs-3b3"></div>
+    </section>
+
+    <section class="submodule" id="sub-3b4">
+      <h3>3B.4 Security Awareness and Training <span class="tag">Part B · Program Management</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Awareness changes behavior; training builds skill; education is for depth and certifications. Different objectives, different audiences.</li>
+          <li>Role-based content beats generic content. Developers, executives, and customer service all face different threats.</li>
+          <li>Measure outcomes (e.g., reduction in incident rates, phishing click-through), not training completion percentages alone.</li>
+          <li>Reinforcement and frequency beat annual one-shot modules.</li>
+        </ul>
+      </div>
+      <div id="qs-3b4"></div>
+    </section>
+
+    <section class="submodule" id="sub-3b5">
+      <h3>3B.5 Management of External Services <span class="tag">Part B · Program Management</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Lifecycle: due diligence → contract (security clauses, right to audit, breach notification, data handling, sub-processor consent) → onboarding → ongoing monitoring → offboarding.</li>
+          <li>You can outsource the work but not the accountability. Regulators and customers hold you responsible.</li>
+          <li>Risk-tier vendors so monitoring effort matches the risk; not every vendor needs an annual deep-dive.</li>
+          <li>Plan for vendor failure: continuity, exit, data return/destruction, alternative providers.</li>
+        </ul>
+      </div>
+      <div id="qs-3b5"></div>
+    </section>
+
+    <section class="submodule" id="sub-3b6">
+      <h3>3B.6 Program Communications and Reporting <span class="tag">Part B · Program Management</span></h3>
+      <div class="key-points">
+        <strong>Key concepts</strong>
+        <ul>
+          <li>Different audiences want different content: board (strategic), executives (operational risk), staff (behavior and obligations), customers/regulators (assurance).</li>
+          <li>Communicate proactively about both risk reduction <em>and</em> remaining risk. Hiding remaining risk damages trust when it materializes.</li>
+          <li>Use storytelling and concrete examples — pure metrics rarely move executive behavior.</li>
+        </ul>
+      </div>
+      <div id="qs-3b6"></div>
+    </section>
+
+    <div class="score-bar" id="score-bar">
+      <span class="progress">0 of 0 answered</span>
+      <span class="score">0 / 0 correct</span>
+      <button id="reset-module" type="button">Reset module</button>
+    </div>
+
+    <div class="module-nav">
+      <a href="domain-2-risk.html">← Domain 2: Risk</a>
+      <a href="domain-4-incident.html">Domain 4: Incident Management →</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">CISM Exam Prep · Domain 3 of 4</div>
+  </footer>
+
+  <script src="../assets/js/quiz.js"></script>
+  <script>
+    const QUESTIONS = [
+      // 3A.1 Resources
+      {
+        id: 'd3-3a1-1', sub: '3a1',
+        scenario: "Your organization has just licensed a top-tier SIEM platform. Six months later, the SOC is overwhelmed and detections are inconsistent. Headcount is unchanged.",
+        question: "What is the MOST likely root cause?",
+        options: [
+          "The SIEM product was the wrong choice.",
+          "Technology was deployed beyond the team's process maturity and capacity, creating noise without added detection value.",
+          "The SOC needs more dashboards.",
+          "Threat intelligence integration is missing."
+        ],
+        answer: 1,
+        explanation: "A common failure pattern: technology outpaces process and people. Without tuning, runbooks, ownership, and skills, even the best SIEM produces alert fatigue. The fix is investing in process and capability before more tooling, not switching products."
+      },
+      {
+        id: 'd3-3a1-2', sub: '3a1',
+        scenario: "You need 24/7 detection coverage but cannot economically hire an internal night shift.",
+        question: "What is the MOST appropriate sourcing decision?",
+        options: [
+          "Run an unstaffed night shift and hope alerts trigger callouts.",
+          "Engage a managed detection and response (MDR) provider for off-hours coverage with clear escalation criteria, while retaining ownership of triage criteria and outcomes.",
+          "Defer 24/7 coverage as nice-to-have.",
+          "Outsource the entire SOC to remove the staffing problem."
+        ],
+        answer: 1,
+        explanation: "Co-sourcing — internal team + MDR for off-hours — is the standard pattern for 24/7 coverage when scale doesn't support a full internal night shift. Outsourcing the whole function may be appropriate but is a bigger strategic decision; deferring 24/7 leaves measurable risk exposed."
+      },
+
+      // 3A.2 Asset / Classification
+      {
+        id: 'd3-3a2-1', sub: '3a2',
+        scenario: "An engineer flags that the data classification scheme — Public / Internal / Confidential / Restricted / Highly Confidential / Legal Hold / Customer-Confidential — is rarely applied because nobody knows which to pick.",
+        question: "What is the BEST first action?",
+        options: [
+          "Issue a policy reminder requiring classification on all documents.",
+          "Simplify the scheme to a small number of clearly-defined levels with examples and decision criteria.",
+          "Mandate that all new documents be Confidential by default.",
+          "Add automated classification scanning before fixing the scheme."
+        ],
+        answer: 1,
+        explanation: "Classification schemes that aren't used are worse than useless — they create false assurance. Simplifying to 3-4 well-defined levels, with examples and a clear decision tree, makes adoption realistic. Tooling and policy reminders won't fix a fundamentally unworkable scheme."
+      },
+      {
+        id: 'd3-3a2-2', sub: '3a2',
+        scenario: "Audit asks for the inventory of systems processing customer PII. Security can list servers and applications but cannot answer reliably which of them touch PII.",
+        question: "What does this PRIMARILY reveal?",
+        options: [
+          "The asset inventory is incomplete.",
+          "The data inventory and data flow mapping are missing — system inventory alone does not answer data-centric questions.",
+          "Auditors are asking the wrong question.",
+          "The classification scheme needs more levels."
+        ],
+        answer: 1,
+        explanation: "System inventory ≠ data inventory. To answer 'where is PII?' you need data flow mapping and data inventory tied to systems and processes. Many programs invest heavily in CMDBs but neglect the data layer, then can't respond to privacy or breach scope questions."
+      },
+
+      // 3A.3 Frameworks
+      {
+        id: 'd3-3a3-1', sub: '3a3',
+        scenario: "Your team adopted NIST SP 800-53 wholesale (over 1,000 controls) and three years later only 40% are operational. Audit findings are growing.",
+        question: "What is the BEST corrective approach?",
+        options: [
+          "Hire more staff to operate all controls.",
+          "Tailor the control baseline to the organization's risk profile and obligations, formally remove non-applicable controls with rationale, and prioritize the rest.",
+          "Switch to a different framework.",
+          "Self-attest to controls that aren't actually operating."
+        ],
+        answer: 1,
+        explanation: "Wholesale adoption without tailoring is the textbook failure. Tailoring (with documented rationale for inclusion/exclusion) is part of how 800-53 is meant to be used. Switching frameworks won't help if the same untailored approach is repeated; self-attestation is fraud."
+      },
+      {
+        id: 'd3-3a3-2', sub: '3a3',
+        scenario: "You operate a workload regulated under HIPAA and also need ISO 27001 certification for B2B sales. The team is duplicating controls.",
+        question: "What is the BEST strategy?",
+        options: [
+          "Run two parallel control sets, one per obligation.",
+          "Adopt one primary integrating framework (e.g., ISO 27001) and map HIPAA Security Rule requirements into it, operating a unified control set with regulation-specific tags.",
+          "Pick whichever obligation is stricter and ignore the other.",
+          "Outsource compliance for the smaller obligation."
+        ],
+        answer: 1,
+        explanation: "An integrating framework with cross-mapped obligations is the standard pattern. It eliminates duplication, reduces audit fatigue, and exposes coverage gaps. Parallel sets and shortcut approaches lead to drift and inconsistent control performance."
+      },
+
+      // 3A.4 Policies / Procedures
+      {
+        id: 'd3-3a4-1', sub: '3a4',
+        scenario: "A line manager argues that the corporate password standard requires 14 characters but their legacy product only supports 12. They want an exception.",
+        question: "How should the exception be handled?",
+        options: [
+          "Deny the exception; standards are mandatory.",
+          "Approve informally and move on.",
+          "Require a formal exception request: justification, risk analysis, compensating controls, expiration date, and risk owner approval — tracked in an exception register.",
+          "Lower the standard to 12 characters globally."
+        ],
+        answer: 2,
+        explanation: "Exceptions are part of mature governance. They must be formal, time-bound, justified, with compensating controls and an explicit accepting party. Informal approvals create silent risk; lowering the standard for everyone harms the program; flat denial without analysis ignores legitimate constraints."
+      },
+      {
+        id: 'd3-3a4-2', sub: '3a4',
+        scenario: "Your information security policy was last approved four years ago. The business has changed significantly since then.",
+        question: "What is the MOST appropriate action?",
+        options: [
+          "Continue using the existing policy until the next major incident.",
+          "Conduct a comprehensive policy review aligned to current business strategy, regulations, and threat landscape; revise as needed and re-approve via senior management.",
+          "Replace the policy entirely with a vendor template.",
+          "Add a banner to the existing policy noting it is under review."
+        ],
+        answer: 1,
+        explanation: "Policies must be reviewed periodically and on material change. A four-year stale policy in a changed business is almost certainly out of alignment. Comprehensive review with re-approval is the right pattern; vendor templates are a starting point at best, never a substitute for organization-specific policy."
+      },
+
+      // 3A.5 Metrics
+      {
+        id: 'd3-3a5-1', sub: '3a5',
+        scenario: "The CISO presents to the board: 'We patched 40,000 vulnerabilities last quarter.'",
+        question: "Why is this metric problematic for a board audience?",
+        options: [
+          "The number is too high to be credible.",
+          "It is an activity metric without context — no target, no risk reduction, no comparison to backlog or appetite, and no trend.",
+          "Vulnerabilities should not be discussed at the board level.",
+          "Patching is an IT metric, not a security metric."
+        ],
+        answer: 1,
+        explanation: "Activity counts without context (target, baseline, trend, risk reduction) are vanity metrics. Boards want to know whether risk is moving in the right direction relative to appetite — not raw activity volume. The same data presented as 'critical-vulnerability backlog reduced 30% to under SLA, residual risk in Top-10 systems trending down' is decision-useful."
+      },
+      {
+        id: 'd3-3a5-2', sub: '3a5',
+        scenario: "A KPI for incident response is 'mean time to detect' (MTTD). It has been steadily improving but the number of unreported incidents (found later by auditors) is growing.",
+        question: "What does this PRIMARILY indicate?",
+        options: [
+          "The KPI is being gamed or measured only for known incidents, missing the population of incidents that are not being detected at all.",
+          "MTTD is the wrong KPI category.",
+          "Auditors are over-reporting.",
+          "The trend is fine because MTTD is improving."
+        ],
+        answer: 0,
+        explanation: "MTTD only measures incidents you detected. If undetected incidents are growing, the metric is missing the denominator — it tells a misleading story. Good metrics are paired (e.g., MTTD with detection coverage and missed-incident audits) so improvements aren't an artifact of selection bias."
+      },
+
+      // 3B.1 Control Design
+      {
+        id: 'd3-3b1-1', sub: '3b1',
+        scenario: "A team proposes implementing strong encryption-at-rest as the only control for protecting a customer-data warehouse.",
+        question: "What is the PRIMARY weakness in this design?",
+        options: [
+          "Encryption-at-rest is outdated.",
+          "A single control is not defense in depth; access controls, key management, monitoring, and integrity controls are also needed because at-rest encryption does not address application-layer access.",
+          "Encryption keys cannot be managed safely.",
+          "Customer data should not be in a warehouse."
+        ],
+        answer: 1,
+        explanation: "Defense in depth requires layered, complementary controls. Encryption-at-rest protects against media theft but not against application-level access by an attacker who has compromised credentials. Effective design pairs preventive controls with detective and corrective layers."
+      },
+      {
+        id: 'd3-3b1-2', sub: '3b1',
+        scenario: "A proposed control achieves a 0.1% additional reduction in residual risk at a cost of $1.5M.",
+        question: "What is the MOST appropriate question to evaluate this proposal?",
+        options: [
+          "Is the control technically the strongest available?",
+          "Is the marginal risk reduction commensurate with the marginal cost, considering alternative uses of the same budget?",
+          "Will the control be available next quarter?",
+          "What does the vendor's reference architecture recommend?"
+        ],
+        answer: 1,
+        explanation: "Control selection is an economic decision: marginal risk reduction vs. marginal cost, with consideration of opportunity cost. Spending $1.5M for 0.1% incremental reduction is rarely defensible if the same budget could reduce a larger risk elsewhere. Strength of a control is not the right criterion in isolation."
+      },
+
+      // 3B.2 Implementation
+      {
+        id: 'd3-3b2-1', sub: '3b2',
+        scenario: "Engineering complains that security review is a bottleneck just before production release.",
+        question: "Which is the MOST effective long-term improvement?",
+        options: [
+          "Add security reviewers proportional to release volume.",
+          "Shift security activities left into the SDLC — design review, automated checks in CI, paved roads — so issues are identified and fixed early instead of at the end.",
+          "Require all releases to pause for security review.",
+          "Eliminate security review for low-risk changes only."
+        ],
+        answer: 1,
+        explanation: "Bolt-on review at the gate scales poorly and breeds resentment. Shifting left embeds controls in design and CI, automates the routine, and reserves human review for genuine risk. This is the well-known 'paved road' or DevSecOps pattern."
+      },
+      {
+        id: 'd3-3b2-2', sub: '3b2',
+        scenario: "A new MFA standard is being rolled out organization-wide. The proposed approach is to enable enforcement for all 50,000 users on the same day.",
+        question: "What is the PRIMARY concern?",
+        options: [
+          "MFA is unreliable at scale.",
+          "Big-bang rollouts amplify risk: support overload, edge-case failures, business disruption, and reputational damage to the program. A piloted, phased rollout reduces those risks.",
+          "Users will refuse to comply.",
+          "MFA conflicts with single sign-on."
+        ],
+        answer: 1,
+        explanation: "Big-bang rollouts of broad behavioral controls are operationally dangerous. Pilot, learn, fix, then scale in waves — with active support — is the standard pattern. The same control delivered well in phases produces a better outcome than a heroic single-day enforcement."
+      },
+
+      // 3B.3 Testing
+      {
+        id: 'd3-3b3-1', sub: '3b3',
+        scenario: "Your team conducts annual self-assessments of all controls. Internal audit consistently finds issues your team did not flag.",
+        question: "What is the PRIMARY issue?",
+        options: [
+          "Internal audit is being unfair.",
+          "Self-assessment lacks the independence and rigor of independent testing; design and operating effectiveness are best confirmed by parties not running the controls.",
+          "Annual cadence is too frequent.",
+          "Self-assessments should be eliminated."
+        ],
+        answer: 1,
+        explanation: "Independence is what gives testing its credibility. Self-assessment is useful for ongoing operational discipline but is not a substitute for independent testing. Mature programs combine self-assessment, second-line review, internal audit, and external assurance, layered by risk."
+      },
+      {
+        id: 'd3-3b3-2', sub: '3b3',
+        scenario: "A control passes design effectiveness testing but fails operating effectiveness testing.",
+        question: "What does this MOST likely mean?",
+        options: [
+          "The control was poorly designed.",
+          "The control is well-designed but not consistently performed; remediation focuses on operational discipline, ownership, automation, or process change rather than redesign.",
+          "The test was performed incorrectly.",
+          "The control should be replaced."
+        ],
+        answer: 1,
+        explanation: "Design vs. operating effectiveness are deliberately distinct. A design pass + operating fail tells you the issue is execution: ownership, training, automation, accountability — not the control itself. Confusing the two leads to redesigning controls that already work in theory."
+      },
+
+      // 3B.4 Awareness
+      {
+        id: 'd3-3b4-1', sub: '3b4',
+        scenario: "Your annual security training has 99% completion but the phishing click-through rate is rising.",
+        question: "What does this MOST suggest?",
+        options: [
+          "The training content is clearly adequate; users are simply careless.",
+          "Completion rate is an activity metric, not a behavior metric. The program likely needs more frequent reinforcement, role-based content, and outcome-based metrics.",
+          "Phishing simulations should be discontinued.",
+          "Annual training is enough; the issue is HR's, not security's."
+        ],
+        answer: 1,
+        explanation: "Annual one-shot completion does little for behavior. Reinforcement, role-based content, and outcome metrics (click-through, report rate, time-to-report) tell you whether the program is changing behavior. Completion is the input metric; behavior change is the goal."
+      },
+      {
+        id: 'd3-3b4-2', sub: '3b4',
+        scenario: "Developers complain that the generic security training does not apply to their work.",
+        question: "What is the MOST appropriate response?",
+        options: [
+          "Require generic training for everyone for fairness.",
+          "Provide role-based training: secure coding, threat modeling, and SDLC for developers; phishing and data handling for general staff; threat-specific content for executives.",
+          "Make security training optional for technical roles.",
+          "Replace training with a quarterly newsletter."
+        ],
+        answer: 1,
+        explanation: "One-size-fits-all training fails everyone. Role-based content is more relevant, more credible, and more effective. Generic content can serve as a baseline for all-hands awareness, but technical and high-risk roles need targeted curricula."
+      },
+
+      // 3B.5 External Services
+      {
+        id: 'd3-3b5-1', sub: '3b5',
+        scenario: "A SaaS vendor processing customer PII just notified you of a breach affecting their environment 60 days ago.",
+        question: "What is the FIRST priority for the security manager?",
+        options: [
+          "Terminate the contract.",
+          "Activate incident response: determine whether your customer data was affected, scope the impact, evaluate notification obligations to regulators and customers, and coordinate with legal — based on contractual breach notification clauses.",
+          "Demand the vendor publish a public statement.",
+          "Replace the vendor immediately."
+        ],
+        answer: 1,
+        explanation: "A vendor breach is your incident if your data is involved. The first priority is scoping impact and meeting your notification obligations — not contract action, which comes later. Contractual breach notification clauses, an incident playbook, and pre-arranged communication paths are why vendor due diligence exists."
+      },
+      {
+        id: 'd3-3b5-2', sub: '3b5',
+        scenario: "Your organization has 800 vendors. The vendor risk team performs the same annual security questionnaire on all of them and is overwhelmed.",
+        question: "What is the BEST way to scale?",
+        options: [
+          "Outsource questionnaires to a managed service.",
+          "Risk-tier vendors based on data sensitivity, criticality, and access; apply proportional due diligence and ongoing monitoring per tier.",
+          "Discontinue questionnaires.",
+          "Reduce questionnaire length for everyone."
+        ],
+        answer: 1,
+        explanation: "Equal treatment of unequal risks is wasteful. Tiering — typically by data sensitivity, criticality, and access depth — lets you spend deep effort on the high-risk vendors and lighter touch on the rest. This is standard third-party risk management practice."
+      },
+
+      // 3B.6 Communications
+      {
+        id: 'd3-3b6-1', sub: '3b6',
+        scenario: "An incident occurred that did not affect customer data. The CEO asks whether to disclose externally to be 'safe.'",
+        question: "Which response is MOST appropriate?",
+        options: [
+          "Disclose immediately to demonstrate transparency.",
+          "Engage legal and communications to determine whether disclosure is required by law, contract, or material to investors; align scope and language with the actual facts; and avoid both over- and under-disclosure.",
+          "Do not disclose because there was no customer impact.",
+          "Defer the decision to the board chair."
+        ],
+        answer: 1,
+        explanation: "Disclosure decisions are governed by legal, contractual, and regulatory obligations and material-event tests, not by sentiment. The right pattern is structured engagement with legal and communications, with disclosure scoped to facts. Over-disclosing without analysis can create liability; under-disclosing required events can be illegal."
+      },
+      {
+        id: 'd3-3b6-2', sub: '3b6',
+        scenario: "Your monthly executive report is full of technical detail. Executives stop reading it.",
+        question: "What is the MOST effective improvement?",
+        options: [
+          "Send the same report more frequently.",
+          "Restructure the report around top risks vs. appetite, material changes since last period, key decisions needed from the audience, and a one-page executive summary; move technical detail to appendices.",
+          "Eliminate the report.",
+          "Translate the technical detail to be more readable."
+        ],
+        answer: 1,
+        explanation: "Executives need decisions and context, not detail. A risk-and-decision framing — top risks, movement vs. appetite, what changed, what the executive needs to do — earns reading time. Detail belongs in appendices for those who want it."
+      }
+    ];
+
+    document.addEventListener('DOMContentLoaded', function () {
+      window.CISM.render(QUESTIONS, {
+        '3a1': 'qs-3a1', '3a2': 'qs-3a2', '3a3': 'qs-3a3',
+        '3a4': 'qs-3a4', '3a5': 'qs-3a5',
+        '3b1': 'qs-3b1', '3b2': 'qs-3b2', '3b3': 'qs-3b3',
+        '3b4': 'qs-3b4', '3b5': 'qs-3b5', '3b6': 'qs-3b6'
+      });
+    });
+  </script>
+</body>
+</html>
